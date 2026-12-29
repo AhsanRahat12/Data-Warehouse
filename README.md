@@ -71,7 +71,3 @@ tests/       quality_checks_silver.sql, quality_checks_gold.sql
 
 6. Run `scripts/gold/ddl_gold.sql` to create the views.
 7. Run the scripts in `tests/`. Queries marked "no results" should return nothing; the `DISTINCT` queries are for reviewing values. The silver birth date check can still list very old dates, which are kept on purpose.
-
-## Credits
-
-Built while following the SQL course by [Data with Baraa](https://github.com/DataWithBaraa/sql-data-warehouse-project), whose project design and datasets this is based on.
